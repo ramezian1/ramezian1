@@ -63,8 +63,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ramezian1&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramezian1&layout=compact&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats-delta-topaz-60.vercel.app/api?username=ramezian1&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats-delta-topaz-60.vercel.app/api/top-langs/?username=ramezian1&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 <p align="center"><i><b>Note:</b> Top languages only reflects my public code, not my full skill set.</i></p>
